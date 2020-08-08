@@ -1,0 +1,1 @@
+This project is related to Project 8 (_**Enhance an existing project**_) from Openclassrooms's Front-End developer career path
