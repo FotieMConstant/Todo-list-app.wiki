@@ -7,7 +7,9 @@ The app shows how to implement MVC approach in JavaScript. Model, View, Controll
 
 What this wiki contains.
 
+* Application overview (Functional description)
 * Program specification
+* Technical description
 * Testing results
 * Bug fixing
 * Audit
