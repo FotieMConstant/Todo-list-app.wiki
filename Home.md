@@ -10,7 +10,7 @@ What this wiki contains.
 * Application overview (Functional description)
 * Program specification
 * Technical description
-* Testing results
+* Tests
 * Bug fixing
 * Audit
 * Competitor audit
