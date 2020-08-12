@@ -3,7 +3,7 @@
 During the testing, two stages of testing were performed. Namely _**manual testing**_ and _**automatic Jasmine based**_ testing
 
 1. During the **manual testing** two bugs were found:
-> * The function "**addItem**" declaration was Misspelled on call. 
+> * The function "**addItem**" declaration was misspelled on call. 
 > * Random ID generating for todos without checking its past occurrence
 2. The Process of **automatic Jasmine testing** required writing additional tests to already existing ones. Based on existing test strategies new tests where added. The newly written test was to check the following.
 
