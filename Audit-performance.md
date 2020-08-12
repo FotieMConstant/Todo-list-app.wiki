@@ -25,7 +25,7 @@ As the two apps differ a lot and todolistme is a more developed solution only ba
 * Resources: 3.0 MB
 
 ## Loading analysis results are available below:
-These technical data was collected from the DevTools tool in Chrome, as well as the [gtmetrix.com](https://gtmetrix.com/) and dareboost sites.
+These technical data was collected from the DevTools tool in Chrome, as well as the [gtmetrix.com](https://gtmetrix.com/) and [dareboost.com](https://www.dareboost.com/) sites.
 ### Competitor's audit
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/competitorNetwork.PNG" alt="competitorNetwork" width="500"/>
