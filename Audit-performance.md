@@ -1,4 +1,6 @@
-# Competitor's audit
+# Technical and functional audit
+
+## The competitor
 Following the competitor's webpage, [todolistme.net](http://todolistme.net/) which was examined too. In addition to todo-list-app it contains the following functionalities:
 
 * Subpages with instructions
@@ -22,14 +24,21 @@ As the two apps differ a lot and todolistme is a more developed solution only ba
 * Page loads in: 10.66s
 * Resources: 3.0 MB
 
-### Loading analysis results are available below:
+## Loading analysis results are available below:
+### Competitor's audit
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/competitorNetwork.PNG" alt="drawing" width="500"/>
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/competitorPerformance.PNG" alt="drawing" width="500"/>
 
+### Our App's audit
 
-## Competitor comparisons
+<img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/fileload.PNG" alt="drawing" width="500"/>
+
+<img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/Performance.PNG" alt="drawing" width="500"/>
+
+
+## Comparison of our application with that of a competitor
 A comparison between the competitor and our application
 
 ```sh
