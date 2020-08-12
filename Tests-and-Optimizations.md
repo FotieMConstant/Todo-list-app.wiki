@@ -38,7 +38,7 @@ During the testing, two stages of testing were performed. Namely _**manual testi
    // }
 ```
 
-2. Modified the "_**for**_" loop in the "**_show_**" method of "_**template ()**_": This modification was done to reduce the usage of variables to improve performance.
+2. Modified the "_**for**_" loop in the "**_show_**" method of "_**template ()**_" in the _**template.js**_: This modification was done to reduce the usage of variables to improve performance.
 
 ```sh
 	Template.prototype.show = function (data) {
