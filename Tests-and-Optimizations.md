@@ -24,7 +24,7 @@ During the testing, two stages of testing were performed. Namely _**manual testi
 > * // assert - Expectation of the test
 
 ## Optimizations
-Removed unnecessary while loops in the Controller.js file (Commented out)
+Removed unnecessary while loops in the **_Controller.js_** file (Commented out)
 
 ```sh
 
