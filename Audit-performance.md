@@ -1,4 +1,4 @@
-# Technical and functional audit
+# Audit performance
 
 ## The competitor
 Following the competitor's webpage, [todolistme.net](http://todolistme.net/) which was examined too. In addition to todo-list-app it contains the following functionalities:
@@ -25,6 +25,7 @@ As the two apps differ a lot and todolistme is a more developed solution only ba
 * Resources: 3.0 MB
 
 ## Loading analysis results are available below:
+These technical data was collected from the DevTools tool in Chrome, as well as the [gtmetrix.com](https://gtmetrix.com/) and dareboost sites.
 ### Competitor's audit
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/competitorNetwork.PNG" alt="drawing" width="500"/>
@@ -32,13 +33,13 @@ As the two apps differ a lot and todolistme is a more developed solution only ba
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/competitorPerformance.PNG" alt="drawing" width="500"/>
 
 ### Our App's audit
-
+Due to the fact that I used gulp plugins to optimize downloads of javascript and CSS files to minimize, concatenate, and optimize production code, I have a relatively performant app compacted to our competitor.
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/fileload.PNG" alt="drawing" width="500"/>
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/Performance.PNG" alt="drawing" width="500"/>
 
 
-## Comparison of our application with that of a competitor
+## Comparison of our application with that of the competitor
 A comparison between the competitor and our application
 
 ```sh
@@ -50,6 +51,13 @@ DOM loads:	3.45 s	          734 ms
 Page loads in:	10.66 s	          2.76 s
 Resources:      3.0 MB            47.6 kb
 ```
+
+## Benchmark data
+
+
+
+
+
 
 ## Summary
 **todolistme**
