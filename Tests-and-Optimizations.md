@@ -18,7 +18,7 @@ During the testing, two stages of testing were performed. Namely _**manual testi
 * should remove an entry from the model
 
 ### Note: 
-* New unit tests are added immediately after the **// TODO: write test** line. The test was broken down into 3 parts.
+* New unit tests were added immediately after the **// TODO: write test** line. The test was broken down into 3 parts.
 > * // arrange - Setting up some data to test against
 > * // act - Take action base on my data
 > * // assert - Expectation of the test
