@@ -67,6 +67,27 @@ Resources:      3.0 MB            36.8 kb
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/TodoListMequalityPerformance.PNG" alt="TodoListMequalityPerformance" width="900"/>
 
+## Technical details
+### 1. Weight and loading time: 
+* **TodoListMe**: _Weight: 1.09 MB Loading: 6.0 s_
+* **Our app**: _Weight: 17.6 kb -1.07MB Loading: 1.0 s - 5.0 s_
+> _**Recommendation**:_ The weight and loading speed of our application matter as we are out for the best performance. that said using gulp to minify the css and js files so they can load faster is a great idea to keep things light.
+
+### 2. External scripts: 
+* **TodoListMe**: _jQuery, Twitter, Facebook, Google Analytics, ads_
+* **Our app**: _No external scripts_
+> _**Recommendation**:_ Not having external scripts(Not too much) making multiple requests is a great way to improve the performance of our application.
+
+### 3. Number of requests: 
+* **TodoListMe**: _108_
+* **Our app**: _7_
+> _**Recommendation**:_ It is very important to have few requests as possible to files. The TodoListMe calls way too many javascript files and images. However, for our app, concatenating the javascript files and then minify them is a great way to avoid multiple requests.
+
+### 4. HTTPS: 
+* **TodoListMe**: _No HTTPS_
+* **Our app**: _HTTPS_
+> _**Recommendation**:_ Set up SSL encryption for our application to ensure data security during communication between the visitor and the application.
+
 ## Recommended changes to our application:
 
 Our app is extremely fast, however less sophisticated than TodoListMe. We need some improvements.
