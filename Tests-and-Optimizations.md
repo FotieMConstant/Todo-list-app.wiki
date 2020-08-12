@@ -22,3 +22,19 @@ During the testing, two stages of testing were performed. Namely _**manual testi
 > * // arrange - Setting up some data to test against
 > * // act - Take action base on my data
 > * // assert - Expectation of the test
+
+## Optimizations
+Removed unnecessary while loops in the Controller.js file (Commented out)
+
+```sh
+
+ //while block not necessary while title[0] is exectly equal to an empty space
+   // while (title[0] === " ") {
+	// 	title = title.slice(1);
+   // }
+      //while block not necessary while title[title.length-1] is exectly equal to an empty space
+  // while (title[title.length-1] === " ") {
+	// 	title = title.slice(0, -1);
+   // }
+```
+
