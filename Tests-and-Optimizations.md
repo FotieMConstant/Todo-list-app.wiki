@@ -24,7 +24,7 @@ During the testing, two stages of testing were performed. Namely _**manual testi
 > * // assert - Expectation of the test
 
 ## Optimizations
-Removed unnecessary while loops in the **_Controller.js_** file (Commented out)
+1. Removed unnecessary while loops in the **_Controller.js_** file (Commented out)
 
 ```sh
 
@@ -38,3 +38,31 @@ Removed unnecessary while loops in the **_Controller.js_** file (Commented out)
    // }
 ```
 
+2. Modified the "_**for**_" loop in the "**_show_**" method of "_**template ()**_": This modification was done to reduce the usage of variables to improve performance.
+
+```sh
+	Template.prototype.show = function (data) {
+		// var i, l;
+		var view = '';
+
+		for (let i = 0; i < data.length; i++) {
+			var template = this.defaultTemplate;
+			var completed = '';
+			var checked = '';
+
+			if (data[i].completed) {
+				completed = 'completed';
+				checked = 'checked';
+			}
+
+			template = template.replace('{{id}}', data[i].id);
+			template = template.replace('{{title}}', escape(data[i].title));
+			template = template.replace('{{completed}}', completed);
+			template = template.replace('{{checked}}', checked);
+
+			view = view + template;
+		}
+
+		return view;
+	};
+``` 
