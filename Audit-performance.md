@@ -33,7 +33,7 @@ These technical data was collected from the DevTools tool in Chrome, as well as 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/competitorPerformance.PNG" alt="competitorPerformance" width="500"/>
 
 ### Our App's audit
-Due to the fact that I used gulp plugins to optimize downloads of javascript and CSS files to minimize, concatenate, and optimize production code, I have a relatively performant app compacted to our competitor.
+Due to the fact that I used gulp plugins to optimize downloads of javascript and CSS files to minimize, concatenate, and optimize production code, we have a relatively performant app compacted to our competitor.
 
 <img src="https://github.com/FotieMConstant/Todo-list-app/blob/master/screenshot/fileload.PNG" alt="fileload" width="500"/>
 
