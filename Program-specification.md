@@ -1,3 +1,4 @@
+You can find a detailed description of all functions in file [here](https://github.com/FotieMConstant/Todo-list-app/wiki/Technical-description)
 ## HTML file
 * **index.html** is the only HTML file in the project. It is the entry point of the application.
 ## CSS files
