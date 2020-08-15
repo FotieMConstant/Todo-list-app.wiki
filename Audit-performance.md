@@ -1,7 +1,7 @@
 # Audit performance
 
 ## The competitor
-Following the competitor's webpage, [todolistme.net](http://todolistme.net/) which was examined too. In addition to todo-list-app it contains the following functionalities:
+Following the competitor's webpage, [todolistme.net](http://todolistme.net/) which was examined. In addition to todo-list-app it contains the following functionalities:
 
 * Subpages with instructions
 * contact information and development options
